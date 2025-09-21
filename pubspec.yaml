@@ -1,0 +1,46 @@
+name: umang_bjp
+description: "BJP MLA Complaint Application"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.2 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.4
+  http: ^1.2.1
+  provider: ^6.1.1
+  cached_network_image: ^3.3.0
+  intl: ^0.18.1
+  url_launcher: ^6.1.7
+  permission_handler: ^11.3.0
+  google_maps_flutter: ^2.6.1
+  geolocator: ^10.1.0
+  location: ^8.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+  # For localization support (optional)
+  generate: true
+
+  # For Google Maps (Android)
+  #
+  # Add the following to your AndroidManifest.xml:
+  # <meta-data
+  #   android:name="com.google.android.geo.API_KEY"
+  #   android:value="YOUR_API_KEY"/>
+  #
+  # For iOS, add to your AppDelegate.swift:
+  # GMSServices.provideAPIKey("YOUR_API_KEY")
